@@ -1,7 +1,7 @@
 ---
-title: VSCode 设置
-description: VSCode settings.json 配置
-tag: Coding, 合集
+title: 深度配置 VSCode
+description: VSCode settings.json 配置详情
+tag: Coding, Editor, VSCode
 last-updated-date: 2026-11-13
 ---
 
@@ -32,6 +32,12 @@ last-updated-date: 2026-11-13
 "terminal.integrated.fontSize": 15,
 ```
 
+鼠标滚轮控制字体大小
+
+```json
+"editor.mouseWheelZoom": true,
+```
+
 - 终端相关设置
 
 - 代码相关设置
@@ -48,6 +54,12 @@ last-updated-date: 2026-11-13
 
 ```json
 "editor.wordWrap": "on",
+```
+
+Tab 的缩进量为 2 个空格单位
+
+```json
+"editor.tabSize": 2,
 ```
 
 - 插件相关设置
