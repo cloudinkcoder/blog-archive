@@ -15,6 +15,11 @@ export default defineConfig({
         activeMatch: "/archlinux/",
       },
       {
+        text: "TeX Live",
+        link: "/texlive/texlive使用教程",
+        activeMatch: "/texlive/",
+      },
+      {
         text: "更多",
         // 下拉菜单形式
         items: [
@@ -34,6 +39,28 @@ export default defineConfig({
           items: [
             { text: "常用操作", link: "/archlinux/常用操作" },
             { text: "Reference", link: "/archlinux/reference" },
+          ],
+        },
+      ],
+      // 当用户访问 texlive 下的任何页面, 显示此侧边栏
+      "/texlive/": [
+        {
+          text: "使用教程",
+          // 是否默认折叠
+          collapsed: false,
+          items: [
+            {
+              text: "目录总览",
+              link: "/texlive/texlive使用教程",
+            },
+            {
+              text: "win10图形化全量安装",
+              link: "/texlive/win10图形化全量安装",
+            },
+            {
+              text: "win10定制化安装",
+              link: "/texlive/win10定制化安装",
+            },
           ],
         },
       ],
