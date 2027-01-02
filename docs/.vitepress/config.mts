@@ -4,6 +4,7 @@ import { defineConfig } from "vitepress";
 export default defineConfig({
   title: "My Blog Archive",
   description: "A Blog Archive Site",
+  // 如果是托管在 GitHub 中的仓库, 需要设置 base 为仓库名
   base: "/blog-archive/",
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
